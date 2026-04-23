@@ -25,5 +25,3 @@ data/          pre-downloaded raw and processed CSVs
 notebooks/     main analysis notebook
 src/           config, data loader, shared utilities
 ```
-
-Vaibhav Wudaru | Georgia Tech | April 2026
